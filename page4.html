@@ -49,7 +49,32 @@
         </select>
         <p class="hint">Optional. Used only for anonymous community statistics.</p>
       </fieldset>
+      <fieldset>
+        <legend>Section 2: Account &amp; Plan</legend>
 
+        <label for="username">Preferred Username</label>
+        <input type="text" id="username" name="username" minlength="4" maxlength="20" placeholder="4–20 characters" required>
+
+        <label for="password">Account Password</label>
+        <input type="password" id="password" name="password" minlength="8" placeholder="At least 8 characters" required>
+        <p class="hint">Use at least 8 characters, mixing letters, numbers and symbols.</p>
+
+        <fieldset>
+          <legend>Membership Tier</legend>
+          <input type="radio" id="tier-community" name="tier" value="community" checked>
+          <label for="tier-community">Community – Free</label>
+
+          <input type="radio" id="tier-pro" name="tier" value="pro">
+          <label for="tier-pro">Pro – $12/month</label>
+
+          <input type="radio" id="tier-enterprise" name="tier" value="enterprise">
+          <label for="tier-enterprise">Enterprise – $49/month</label>
+        </fieldset>
+
+        <label for="experience">Coding Experience (years)</label>
+        <input type="range" id="experience" name="experience" min="0" max="10" value="1">
+        <p class="hint">Drag the slider to show your years of coding experience (0–10).</p>
+      </fieldset>
     </form>
   </main>
 </body>
