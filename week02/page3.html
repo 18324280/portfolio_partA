@@ -75,6 +75,24 @@
 &lt;/body&gt;
 &lt;/html&gt;</code></pre>
     </section>
+        <section id="best-practices">
+      <h2>Interactive Best-Practices Reference</h2>
+
+      <details>
+        <summary>HTML Markup Structure &amp; Nesting Guidelines</summary>
+        <p>Always ensure tags are closed properly and nested logically without visual overlapping. Never place block-level elements (such as <code>div</code> or <code>p</code>) inside inline elements like <code>span</code> or <code>a</code>. Maintain lowercase tag names for consistency across build tools.</p>
+      </details>
+
+      <details>
+        <summary>Image Accessibility &amp; Text Alternatives</summary>
+        <p>Every non-decorative <code>img</code> element must include a descriptive <code>alt</code> attribute explaining the visual content. Decorative images should use empty string attributes (<code>alt=""</code>) to instruct screen readers to bypass them silently.</p>
+      </details>
+
+      <details>
+        <summary>Table Structuring Standards</summary>
+        <p>Avoid using HTML tables for page layouts. Reserve table elements strictly for tabular data, and always include explicit header cells (<code>th</code>) with <code>scope="col"</code> or <code>scope="row"</code> attributes to facilitate assistive device navigation.</p>
+      </details>
+    </section>
   </main>
 </body>
 </html>
