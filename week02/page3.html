@@ -93,6 +93,68 @@
         <p>Avoid using HTML tables for page layouts. Reserve table elements strictly for tabular data, and always include explicit header cells (<code>th</code>) with <code>scope="col"</code> or <code>scope="row"</code> attributes to facilitate assistive device navigation.</p>
       </details>
     </section>
+        <section id="comparison">
+      <h2>Semantic Element Comparison Matrix</h2>
+      <table>
+        <caption>Comparison of common HTML5 semantic elements</caption>
+        <thead>
+          <tr>
+            <th scope="col">Tag</th>
+            <th scope="col">Display Mode</th>
+            <th scope="col">Primary Function</th>
+            <th scope="col">Accessibility Role</th>
+            <th scope="col">HTML5 Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><code>&lt;header&gt;</code></th>
+            <td>Block</td>
+            <td>Contains introductory content, site titles, branding logos, or global navigation links.</td>
+            <td>banner landmark</td>
+            <td>Standardized</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>&lt;nav&gt;</code></th>
+            <td>Block</td>
+            <td>Encloses major navigation blocks such as menus, paginations, and table-of-contents links.</td>
+            <td>navigation landmark</td>
+            <td>Standardized</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>&lt;main&gt;</code></th>
+            <td>Block</td>
+            <td>Encapsulates the dominant, non-repeating core content unique to the document.</td>
+            <td>main landmark</td>
+            <td>Standardized</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>&lt;article&gt;</code></th>
+            <td>Block</td>
+            <td>Wraps reusable, self-contained compositions like blog posts, news stories, or forum entries.</td>
+            <td>article landmark</td>
+            <td>Standardized</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>&lt;mark&gt;</code></th>
+            <td>Inline</td>
+            <td>Highlights specific text passages for reference or contextual relevance.</td>
+            <td>Generic inline text</td>
+            <td>Standardized</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="5">Summary: Semantic tags replace non-descriptive <code>div</code> containers for cleaner, native document parsing.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <aside>
+      <h2>Next Step</h2>
+      <p>Proceed to Task 4: <a href="page4.html">Complete Member Registration Form</a></p>
+    </aside>
   </main>
 </body>
 </html>
