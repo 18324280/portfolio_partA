@@ -75,6 +75,35 @@
         <input type="range" id="experience" name="experience" min="0" max="10" value="1">
         <p class="hint">Drag the slider to show your years of coding experience (0–10).</p>
       </fieldset>
+            <fieldset>
+        <legend>Section 3: Preferences &amp; Terms</legend>
+
+        <label for="role">Current Role</label>
+        <select id="role" name="role">
+          <option value="student">Full-Time Student</option>
+          <option value="frontend">Frontend Developer</option>
+          <option value="fullstack">Full-stack Engineer</option>
+          <option value="uiux">UI/UX Designer</option>
+          <option value="other">Other Professional</option>
+        </select>
+
+        <fieldset>
+          <legend>Newsletters</legend>
+          <input type="checkbox" id="news-weekly" name="newsletter" value="weekly">
+          <label for="news-weekly">Weekly digest</label>
+
+          <input type="checkbox" id="news-events" name="newsletter" value="events">
+          <label for="news-events">Events and workshops</label>
+        </fieldset>
+
+        <label for="comments">Short Bio / Learning Goals</label>
+        <textarea id="comments" name="comments" rows="4" placeholder="Tell us a bit about yourself..."></textarea>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I agree to the Terms of Service</label>
+      </fieldset>
+
+      <button type="submit">Create Account</button>
     </form>
   </main>
 </body>
