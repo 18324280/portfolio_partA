@@ -68,10 +68,21 @@ function handleFormSubmit(event) {
   if (!termsAccepted) {
     errors.push('You must agree to the Terms of Service.');
   }
+ // Clear any errors from a previous attempt
+  errorContainer.textContent = '';
 
   if (errors.length > 0) {
     event.preventDefault();
-    console.log(errors);
+
+    const errorList = document.createElement('ul');
+    errors.forEach(function (message) {
+      const item = document.createElement('li');
+      item.textContent = message;
+      errorList.appendChild(item);
+    });
+
+    errorContainer.appendChild(errorList);
+    errorContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 }
 
