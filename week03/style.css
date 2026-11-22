@@ -122,3 +122,30 @@ fieldset fieldset {
   align-items: center;
   gap: 0.5rem 1rem;
 }
+.hint {
+  grid-column: 1 / -1;
+  font-size: 0.85rem;
+  color: #666666;
+}
+
+label {
+  font-weight: 600;
+  color: #333333;
+}
+
+input,
+select,
+textarea {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: inherit;
+  width: 100%;
+}
+
+/* Radios and checkboxes keep their natural size */
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+}
