@@ -37,3 +37,42 @@ commentsBox.addEventListener('input', function () {
   const count = commentsBox.value.length;
   charCounter.textContent = count + ' characters';
 });
+
+// ===== Task 4: In-Page Error Validation Before Submit =====
+const registrationForm = document.getElementById('registration-form');
+const errorContainer = document.getElementById('error-container');
+
+function handleFormSubmit(event) {
+  const errors = [];
+
+  const fullName = document.getElementById('fullname').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const username = document.getElementById('username').value.trim();
+  const password = document.getElementById('password').value;
+  const termsAccepted = document.getElementById('terms').checked;
+
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  if (fullName.length < 2) {
+    errors.push('Full Legal Name must be at least 2 characters.');
+  }
+  if (!emailPattern.test(email)) {
+    errors.push('Please enter a valid email address (e.g. user@domain.com).');
+  }
+  if (username.length < 4 || username.length > 20) {
+    errors.push('Preferred Username must be between 4 and 20 characters.');
+  }
+  if (password.length < 8) {
+    errors.push('Account Password must be at least 8 characters.');
+  }
+  if (!termsAccepted) {
+    errors.push('You must agree to the Terms of Service.');
+  }
+
+  if (errors.length > 0) {
+    event.preventDefault();
+    console.log(errors);
+  }
+}
+
+registrationForm.addEventListener('submit', handleFormSubmit);
