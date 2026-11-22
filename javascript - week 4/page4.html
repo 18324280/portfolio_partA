@@ -25,7 +25,7 @@
     <p>Create your developer community account by completing the three sections below.</p>
 
     <form id="registration-form" action="https://httpbin.org/post" method="post" novalidate>
-
+      <div id="error-container"></div>
       <fieldset>
         <legend>Section 1: Personal Details</legend>
 
@@ -61,17 +61,19 @@
 
         <label for="password">Account Password</label>
         <input type="password" id="password" name="password" minlength="8" placeholder="At least 8 characters" required>
+        <input type="checkbox" id="show-password-checkbox">
+        <label for="show-password-checkbox">Show password</label>
         <p class="hint">Use at least 8 characters, mixing letters, numbers and symbols.</p>
 
         <fieldset>
           <legend>Membership Tier</legend>
-          <input type="radio" id="tier-community" name="tier" value="community" checked>
+          <input type="radio" id="tier-community" name="tier" value="community" data-monthly="0" checked>
           <label for="tier-community">Community – Free</label>
 
-          <input type="radio" id="tier-pro" name="tier" value="pro">
+          <input type="radio" id="tier-pro" name="tier" value="pro" data-monthly="12">
           <label for="tier-pro">Pro – $12/month</label>
 
-          <input type="radio" id="tier-enterprise" name="tier" value="enterprise">
+          <input type="radio" id="tier-enterprise" name="tier" value="enterprise" data-monthly="49">
           <label for="tier-enterprise">Enterprise – $49/month</label>
         </fieldset>
 
@@ -79,6 +81,9 @@
         <input type="range" id="experience" name="experience" min="0" max="10" value="1">
         <p class="hint">Drag the slider to show your years of coding experience (0–10).</p>
       </fieldset>
+
+      <p id="annual-cost-message">Annual cost: $0 per year.</p>
+
       <fieldset>
         <legend>Section 3: Preferences &amp; Terms</legend>
 
@@ -102,6 +107,7 @@
 
         <label for="comments">Short Bio / Learning Goals</label>
         <textarea id="comments" name="comments" rows="4" placeholder="Tell us a bit about yourself..."></textarea>
+        <p id="char-counter" class="hint">0 characters</p>
 
         <input type="checkbox" id="terms" name="terms" required>
         <label for="terms">I agree to the Terms of Service</label>
