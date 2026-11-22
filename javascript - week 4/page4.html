@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Portal | Mel Mangrobang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <img src="logo.png" alt="Site logo">
+    <nav>
+      <ul>
+        <li><a href="page1.html">Home</a></li>
+        <li><a href="page2.html">Profile</a></li>
+        <li><a href="page3.html">HTML Guide</a></li>
+        <li><a href="page4.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Member Registration Portal</h1>
+    <p>Create your developer community account by completing the three sections below.</p>
+
+    <form id="registration-form" action="https://httpbin.org/post" method="post" novalidate>
+
+      <fieldset>
+        <legend>Section 1: Personal Details</legend>
+
+        <label for="fullname">Full Legal Name</label>
+        <input type="text" id="fullname" name="fullname" minlength="2" placeholder="e.g. Jane Citizen" required>
+
+        <label for="email">Primary Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="phone">Mobile Number</label>
+        <input type="tel" id="phone" name="phone" pattern="04[0-9]{8}" placeholder="0412345678">
+        <p class="hint">Australian mobile: 10 digits starting with 04, no spaces.</p>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob">
+
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender">
+          <option value="">Select an option</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+          <option value="non-binary">Non-binary</option>
+          <option value="not-specified">Prefer not to say</option>
+        </select>
+        <p class="hint">Optional. Used only for anonymous community statistics.</p>
+      </fieldset>
+      <fieldset>
+        <legend>Section 2: Account &amp; Plan</legend>
+
+        <label for="username">Preferred Username</label>
+        <input type="text" id="username" name="username" minlength="4" maxlength="20" placeholder="4–20 characters"
+          required>
+
+        <label for="password">Account Password</label>
+        <input type="password" id="password" name="password" minlength="8" placeholder="At least 8 characters" required>
+        <p class="hint">Use at least 8 characters, mixing letters, numbers and symbols.</p>
+
+        <fieldset>
+          <legend>Membership Tier</legend>
+          <input type="radio" id="tier-community" name="tier" value="community" checked>
+          <label for="tier-community">Community – Free</label>
+
+          <input type="radio" id="tier-pro" name="tier" value="pro">
+          <label for="tier-pro">Pro – $12/month</label>
+
+          <input type="radio" id="tier-enterprise" name="tier" value="enterprise">
+          <label for="tier-enterprise">Enterprise – $49/month</label>
+        </fieldset>
+
+        <label for="experience">Coding Experience (years)</label>
+        <input type="range" id="experience" name="experience" min="0" max="10" value="1">
+        <p class="hint">Drag the slider to show your years of coding experience (0–10).</p>
+      </fieldset>
+      <fieldset>
+        <legend>Section 3: Preferences &amp; Terms</legend>
+
+        <label for="role">Current Role</label>
+        <select id="role" name="role">
+          <option value="student">Full-Time Student</option>
+          <option value="frontend">Frontend Developer</option>
+          <option value="fullstack">Full-stack Engineer</option>
+          <option value="uiux">UI/UX Designer</option>
+          <option value="other">Other Professional</option>
+        </select>
+
+        <fieldset>
+          <legend>Newsletters</legend>
+          <input type="checkbox" id="news-weekly" name="newsletter" value="weekly">
+          <label for="news-weekly">Weekly digest</label>
+
+          <input type="checkbox" id="news-events" name="newsletter" value="events">
+          <label for="news-events">Events and workshops</label>
+        </fieldset>
+
+        <label for="comments">Short Bio / Learning Goals</label>
+        <textarea id="comments" name="comments" rows="4" placeholder="Tell us a bit about yourself..."></textarea>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I agree to the Terms of Service</label>
+        <button type="submit">Create Account</button>
+      </fieldset>
+
+
+    </form>
+    <aside>
+      <h2>Data Protection Notice</h2>
+      <p>Your details are used only to manage your membership. We do not sell or share your personal information with
+        third parties, and you can request deletion of your account at any time.</p>
+    </aside>
+  </main>
+  <footer>
+    <p>&copy; 2026 Mel Mangrobang. INFS2012 Portfolio Part A.</p>
+  </footer>
+  <script src="js/form.js"></script>
+</body>
+
+</html>
