@@ -16,3 +16,15 @@ function updateAnnualCost(event) {
 tierRadios.forEach(function (radio) {
   radio.addEventListener('change', updateAnnualCost);
 });
+
+// ===== Task 2: Show / Hide Password Toggle =====
+const passwordInput = document.getElementById('password');
+const showPasswordCheckbox = document.getElementById('show-password-checkbox');
+
+showPasswordCheckbox.addEventListener('change', function () {
+  if (showPasswordCheckbox.checked) {
+    passwordInput.type = 'text';
+  } else {
+    passwordInput.type = 'password';
+  }
+});
