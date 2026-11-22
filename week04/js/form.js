@@ -28,3 +28,12 @@ showPasswordCheckbox.addEventListener('change', function () {
     passwordInput.type = 'password';
   }
 });
+
+// ===== Task 3: Textarea Character Counter =====
+const commentsBox = document.getElementById('comments');
+const charCounter = document.getElementById('char-counter');
+
+commentsBox.addEventListener('input', function () {
+  const count = commentsBox.value.length;
+  charCounter.textContent = count + ' characters';
+});
