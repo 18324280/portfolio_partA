@@ -93,3 +93,32 @@ nav a:focus-visible {
   outline: 2px solid #ff5c5e;
   outline-offset: 2px;
 }
+/* ===== Task 4: Form Styling ===== */
+form {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid #cccccc;
+  max-width: 540px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Each fieldset is the two-column grid: labels left, inputs right */
+fieldset {
+  padding: 1rem 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+/* Tier and newsletter groups span both columns and sit in a row */
+fieldset fieldset {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
