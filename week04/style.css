@@ -171,6 +171,22 @@ input[placeholder]:not(:placeholder-shown):valid {
 input[placeholder]:not(:placeholder-shown):invalid {
   border-color: #dc3545;
 }
+/* ===== Week 4: Error Container ===== */
+#error-container {
+  background-color: #fdecea;
+  border: 1px solid #dc3545;
+  border-radius: 4px;
+  padding: 1rem 1.5rem;
+  color: #dc3545;
+}
+
+#error-container:empty {
+  display: none;
+}
+
+#error-container ul {
+  padding-left: 1.25rem;
+}
 /* ===== Task 5: Responsive Layout ===== */
 @media (max-width: 600px) {
   header {
